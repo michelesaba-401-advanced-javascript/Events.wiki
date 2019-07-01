@@ -4,3 +4,4 @@ These type of notifications, behind the scenes, are event emitters that are buil
 In Node.Js you can set up event emitters by using the Node "Events" module.
 
 
+Pt. 2 Socket.IO is a library that enables real-time, bidirectional and event-based communication between the browser and the server. 
